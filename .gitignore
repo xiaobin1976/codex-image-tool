@@ -1,0 +1,15 @@
+.venv/
+.vendor/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+logs/*
+!logs/.gitkeep
+
+output/*
+!output/.gitkeep
+
+.DS_Store
+Thumbs.db
